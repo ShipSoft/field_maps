@@ -29,7 +29,7 @@
       "name": "MuonShield",
       "volume_pattern": "/SHiP/muon_shield",
       "map": "muon_shield_TRY_2026",
-      "translation": [0, 0, 2040]
+      "translation": [0, 0, 2140]
     },
     {
       "name": "Spectrometer",
