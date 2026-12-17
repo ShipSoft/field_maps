@@ -19,7 +19,7 @@ The package installs into `$PREFIX/share/field/`:
 
 | File | Map | Magnet | Placement (mm) | Symmetry |
 |---|---|---|---|---|
-| `muon_shield_TRY_2026.root` | `muon_shield_TRY_2026` | `/SHiP/muon_shield` | (0, 0, 2040) | quadrant dipole |
+| `muon_shield_TRY_2026.root` | `muon_shield_TRY_2026` | `/SHiP/muon_shield` | (0, 0, 2140) | quadrant dipole |
 | `spectrometer_V21_2455.root` | `spectrometer_V21_2455` | `/SHiP/magnet` | (0, 0, 89720) | none |
 | `placements.json` | | | | |
 | `field_maps.libsonnet` | | | | |
@@ -49,8 +49,9 @@ live in `placements.json`. They match the volume positions of the
 `shipgeometry` version recorded in its `geometry` entry. Bump that version
 together with the translations when the geometry moves.
 
-FairShip uses its own geometry and places the maps differently: the shield at
-about z = 2140 mm and the spectrometer at z = 89720 mm.
+FairShip uses its own geometry, but places the maps at the same positions as
+shipgeometry 0.4.0: the shield at its entrance, z = 2140 mm, and the
+spectrometer at z = 89720 mm.
 
 ## Use
 
