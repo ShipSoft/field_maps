@@ -27,6 +27,11 @@ The package installs into `$PREFIX/share/field/`:
 The muon shield map starts at the shield entrance. The spectrometer map is
 centred on the magnet.
 
+The spectrometer's fringe field reaches into the tracker stations, so the
+manifest also places its map, at the same position, on the two trackers
+containers beside the magnet, `/SHiP/trackers/upstream` and
+`/SHiP/trackers/downstream`.
+
 Both maps are converted with `fairship_to_fieldmap` from FairShip's `files/`
 directory at the commit given in `placements.json`:
 
@@ -64,7 +69,7 @@ local field_maps = import 'field_maps.libsonnet';
 ```
 
 `field_maps.magnets` has one `{name, volume_pattern, file, map, translation}`
-entry per magnet, which is the shape `SHiP::FieldMapSource` takes. Other code
+entry per volume that carries a map, which is the shape `SHiP::FieldMapSource` takes. Other code
 can read `placements.json` directly.
 
 ## Build
