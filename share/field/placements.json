@@ -36,6 +36,18 @@
       "volume_pattern": "/SHiP/magnet",
       "map": "spectrometer_V21_2455",
       "translation": [0, 0, 89720]
+    },
+    {
+      "name": "SpectrometerFringeUpstream",
+      "volume_pattern": "/SHiP/trackers/upstream",
+      "map": "spectrometer_V21_2455",
+      "translation": [0, 0, 89720]
+    },
+    {
+      "name": "SpectrometerFringeDownstream",
+      "volume_pattern": "/SHiP/trackers/downstream",
+      "map": "spectrometer_V21_2455",
+      "translation": [0, 0, 89720]
     }
   ]
 }
